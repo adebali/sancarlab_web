@@ -1,5 +1,27 @@
 [  
-  {
+ {
+        "pmid": "43017821",
+        "title": "Chronotherapy at a Crossroads: Restoring Rigor and Trust in Circadian Medicine.",
+        "authors": [
+            {
+                "name": "Van Gelder RN",
+                "authtype": "Author",
+                "clusterid": ""
+            },
+          {
+                "name": "Sancar A",
+                "authtype": "Author",
+                "clusterid": ""
+            }
+        ],
+        "pubYear": "2026",
+        "journal": "J Biol Rhythms",
+        "volume": " ",
+        "issue": "",
+        "pages": " ",
+        "doi": "10.1177/07487304261503004.",
+        "sortpubdate": "2026/10/19 00:00"
+    }, {
         "pmid": "42156140",
         "title": "A new perspective on ATR's role in translesion synthesis.",
         "authors": [
